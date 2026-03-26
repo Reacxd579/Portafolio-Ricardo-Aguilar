@@ -1,0 +1,561 @@
+<!doctype html>
+
+<html class="scroll-smooth" lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portafolio</title>
+
+    <!-- Tailwind -->
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- FontAwesome -->
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+
+    <!-- Fuente -->
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- CSS -->
+
+    <link rel="stylesheet" href="./assets/css/styles.css" />
+  </head>
+
+  <body class="bg-white text-black">
+    <!-- HEADER -->
+    <header
+      class="bg-black text-white px-10 py-8 flex justify-between items-center"
+    >
+      <!-- LOGO -->
+      <h1 class="font-bold text-2xl md:text-3xl tracking-wide">
+        FRONT-END <span class="text-orange-500">DEVELOPER</span>
+      </h1>
+
+      <!-- NAV -->
+      <nav class="space-x-10 text-base md:text-lg font-medium">
+        <a
+          href="#about"
+          class="relative group hover:text-orange-500 transition duration-300"
+        >
+          Sobre Mí
+          <span
+            class="absolute left-0 -bottom-1 w-0 h-[2px] bg-orange-500 transition-all duration-300 group-hover:w-full"
+          ></span>
+        </a>
+
+        <a
+          href="#work"
+          class="relative group hover:text-orange-500 transition duration-300"
+        >
+          Proyectos
+          <span
+            class="absolute left-0 -bottom-1 w-0 h-[2px] bg-orange-500 transition-all duration-300 group-hover:w-full"
+          ></span>
+        </a>
+
+        <a
+          href="#skills"
+          class="relative group hover:text-orange-500 transition duration-300"
+        >
+          Habilidades
+          <span
+            class="absolute left-0 -bottom-1 w-0 h-[2px] bg-orange-500 transition-all duration-300 group-hover:w-full"
+          ></span>
+        </a>
+
+        <a
+          href="#competencias"
+          class="relative group hover:text-orange-500 transition duration-300"
+        >
+          Competencias
+          <span
+            class="absolute left-0 -bottom-1 w-0 h-[2px] bg-orange-500 transition-all duration-300 group-hover:w-full"
+          ></span>
+        </a>
+      </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="px-12 pt-24 pb-24">
+      <div class="grid md:grid-cols-2 items-center gap-16">
+        <!-- IZQUIERDA -->
+        <div class="max-w-xl">
+          <h1
+            class="mt-4 text-7xl md:text-8xl lg:text-9xl font-bold leading-tight"
+          >
+            Ricardo <br />
+            <span class="text-orange-500">Aguilar</span>
+          </h1>
+
+          <p class="mt-6 text-gray-600 text-xl leading-relaxed">
+            Diseño y desarrollo de experiencias digitales modernas, combinando
+            creatividad, funcionalidad y detalle visual.
+          </p>
+
+          <!-- BOTONES -->
+          <div class="mt-10 flex gap-5">
+            <a
+              href="#work"
+              class="bg-black text-white px-7 py-3 rounded-lg text-base font-medium hover:bg-orange-500 transition"
+            >
+              Explorar proyectos
+            </a>
+
+            <a
+              href="#skills"
+              class="text-black border-b-2 border-black text-base hover:border-orange-500 hover:text-orange-500 transition"
+            >
+              Ver habilidades →
+            </a>
+          </div>
+        </div>
+
+        <!-- DERECHA -->
+        <div class="relative">
+          <div
+            class="absolute -top-6 -right-6 w-full h-full bg-orange-500 rounded-xl opacity-10"
+          ></div>
+
+          <img
+            src="./assets/img/logo.jpg"
+            class="relative w-full h-[380px] md:h-[420px] object-cover rounded-xl shadow-xl"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- SOBRE MÍ -->
+    <section id="about" class="px-10 mt-32 pt-24 pb-28 hidden-section bg-white">
+      <!-- CONTENEDOR CENTRADO -->
+      <div class="max-w-5xl mx-auto text-center">
+        <!-- TÍTULO -->
+        <h2 class="secondary-title mx-auto">SOBRE MÍ</h2>
+        <div class="w-16 h-1 bg-orange-500 mt-4 mb-10 mx-auto rounded"></div>
+
+        <!-- TEXTO PRINCIPAL -->
+        <p class="text-gray-700 text-2xl leading-relaxed font-medium">
+          Desarrollo interfaces modernas y experiencias digitales funcionales,
+          combinando diseño, lógica y detalle visual para crear soluciones
+          claras y atractivas.
+        </p>
+
+        <!-- TEXTO SECUNDARIO -->
+        <p class="mt-6 text-gray-600 leading-relaxed max-w-3xl mx-auto">
+          Mi enfoque está en transformar ideas en productos digitales
+          intuitivos, priorizando la experiencia del usuario y la claridad en
+          cada interfaz. Construyo soluciones limpias, responsivas y orientadas
+          a resultados reales.
+        </p>
+
+        <!-- FRASE DESTACADA -->
+        <div class="mt-12">
+          <p
+            class="text-gray-800 italic text-xl border-l-4 border-orange-500 pl-6 inline-block text-left"
+          >
+            “Construyo interfaces que no solo funcionan, sino que comunican,
+            guían y generan experiencias claras y atractivas.”
+          </p>
+        </div>
+
+        <!-- STATS -->
+        <div class="mt-16 flex justify-center gap-20">
+          <div>
+            <h3 class="text-4xl font-bold text-orange-500">+3</h3>
+            <p class="text-gray-500 text-sm mt-2">Proyectos</p>
+          </div>
+
+          <div>
+            <h3 class="text-4xl font-bold text-orange-500">Frontend</h3>
+            <p class="text-gray-500 text-sm mt-2">Especialidad</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROYECTOS -->
+    <section
+      id="work"
+      class="px-10 mt-32 pt-16 pb-24 bg-gray-50 hidden-section"
+    >
+      <!-- TÍTULO -->
+      <h2 class="secondary-title">MIS PROYECTOS</h2>
+
+      <!-- DETALLE VISUAL -->
+      <div class="w-1/4 h-2 bg-orange-500 mt-4 mb-6 rounded"></div>
+
+      <!-- DESCRIPCIÓN PRO -->
+      <div class="mt-6 border-l-4 border-orange-500 pl-6">
+        <p
+          class="text-gray-700 text-xl leading-relaxed tracking-wide font-medium"
+        >
+          Selección de proyectos en desarrollo web y videojuegos, enfocados en
+          la creación de experiencias digitales modernas, funcionales y
+          visualmente atractivas, combinando diseño, lógica y creatividad.
+        </p>
+      </div>
+
+      <!-- GRID -->
+      <div id="projectsContainer" class="grid md:grid-cols-2 gap-8 mt-12"></div>
+    </section>
+
+    <!-- HABILIDADES -->
+    <section
+      id="skills"
+      class="px-10 mt-32 pt-16 pb-24 bg-white hidden-section"
+    >
+      <!-- TÍTULO -->
+      <h2 class="secondary-title">HABILIDADES</h2>
+      <div class="w-12 h-1 bg-orange-500 mt-4 mb-6 rounded"></div>
+
+      <!-- GRID -->
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mt-10">
+        <!-- CARD 1 -->
+        <div
+          class="group border p-6 rounded-xl hover:shadow-xl hover:-translate-y-2 transition duration-300"
+        >
+          <h3 class="text-xl font-bold flex items-center gap-2">
+            <i class="fab fa-html5 text-orange-500 text-2xl"></i>
+            HTML & CSS
+          </h3>
+
+          <p class="mt-3 text-gray-600">
+            Desarrollo de interfaces modernas, responsivas y optimizadas para
+            una mejor experiencia de usuario.
+          </p>
+
+          <!-- TAGS -->
+          <div class="mt-4 flex flex-wrap gap-2">
+            <span class="text-xs bg-gray-200 px-2 py-1 rounded"
+              >Responsive</span
+            >
+            <span class="text-xs bg-gray-200 px-2 py-1 rounded">UI/UX</span>
+            <span class="text-xs bg-gray-200 px-2 py-1 rounded">Tailwind</span>
+          </div>
+
+          <!-- BARRA -->
+          <div class="mt-4">
+            <div class="h-2 bg-gray-200 rounded">
+              <div class="h-2 bg-orange-500 rounded w-[90%]"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD 2 -->
+        <div
+          class="group border p-6 rounded-xl hover:shadow-xl hover:-translate-y-2 transition duration-300"
+        >
+          <h3 class="text-xl font-bold flex items-center gap-2">
+            <i class="fab fa-laravel text-red-500 text-2xl"></i>
+            Laravel
+          </h3>
+
+          <p class="mt-3 text-gray-600">
+            Desarrollo backend con arquitectura MVC, gestión de bases de datos y
+            creación de APIs escalables.
+          </p>
+
+          <div class="mt-4 flex flex-wrap gap-2">
+            <span class="text-xs bg-gray-200 px-2 py-1 rounded">PHP</span>
+            <span class="text-xs bg-gray-200 px-2 py-1 rounded">MySQL</span>
+            <span class="text-xs bg-gray-200 px-2 py-1 rounded">MVC</span>
+          </div>
+
+          <div class="mt-4">
+            <div class="h-2 bg-gray-200 rounded">
+              <div class="h-2 bg-red-500 rounded w-[85%]"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD 3 -->
+        <div
+          class="group border p-6 rounded-xl hover:shadow-xl hover:-translate-y-2 transition duration-300"
+        >
+          <h3 class="text-xl font-bold flex items-center gap-2">
+            <i class="fas fa-gamepad text-green-500 text-2xl"></i>
+            Unity
+          </h3>
+
+          <p class="mt-3 text-gray-600">
+            Creación de videojuegos 2D con mecánicas interactivas y enfoque en
+            experiencia del usuario.
+          </p>
+
+          <div class="mt-4 flex flex-wrap gap-2">
+            <span class="text-xs bg-gray-200 px-2 py-1 rounded">C#</span>
+            <span class="text-xs bg-gray-200 px-2 py-1 rounded">2D</span>
+            <span class="text-xs bg-gray-200 px-2 py-1 rounded">Game Dev</span>
+          </div>
+
+          <div class="mt-4">
+            <div class="h-2 bg-gray-200 rounded">
+              <div class="h-2 bg-green-500 rounded w-[80%]"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD 4 -->
+        <div
+          class="group border p-6 rounded-xl hover:shadow-xl hover:-translate-y-2 transition duration-300"
+        >
+          <h3 class="text-xl font-bold flex items-center gap-2">
+            <i class="fas fa-wind text-cyan-500 text-2xl"></i>
+            Tailwind CSS
+          </h3>
+
+          <p class="mt-3 text-gray-600">
+            Desarrollo de interfaces modernas utilizando utilidades CSS para
+            crear diseños rápidos, responsivos y escalables.
+          </p>
+
+          <div class="mt-4 flex flex-wrap gap-2">
+            <span class="text-xs bg-gray-200 px-2 py-1 rounded"
+              >Utility First</span
+            >
+            <span class="text-xs bg-gray-200 px-2 py-1 rounded"
+              >Responsive</span
+            >
+            <span class="text-xs bg-gray-200 px-2 py-1 rounded">UI</span>
+          </div>
+
+          <div class="mt-4">
+            <div class="h-2 bg-gray-200 rounded">
+              <div class="h-2 bg-cyan-500 rounded w-[75%]"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD 5 -->
+        <div
+          class="group border p-6 rounded-xl hover:shadow-xl hover:-translate-y-2 transition duration-300"
+        >
+          <h3 class="text-xl font-bold flex items-center gap-2">
+            <i class="fas fa-database text-blue-500 text-2xl"></i>
+            SQL
+          </h3>
+
+          <p class="mt-3 text-gray-600">
+            Conocimientos en consultas básicas, manejo de bases de datos
+            relacionales y estructuras de información.
+          </p>
+
+          <div class="mt-4 flex flex-wrap gap-2">
+            <span class="text-xs bg-gray-200 px-2 py-1 rounded">Queries</span>
+            <span class="text-xs bg-gray-200 px-2 py-1 rounded">MySQL</span>
+            <span class="text-xs bg-gray-200 px-2 py-1 rounded">CRUD</span>
+          </div>
+
+          <div class="mt-4">
+            <div class="h-2 bg-gray-200 rounded">
+              <div class="h-2 bg-blue-500 rounded w-[65%]"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD 6 -->
+        <div
+          class="group border p-6 rounded-xl hover:shadow-xl hover:-translate-y-2 transition duration-300"
+        >
+          <h3 class="text-xl font-bold flex items-center gap-2">
+            <i class="fas fa-file-alt text-orange-400 text-2xl"></i>
+            Microsoft Office
+          </h3>
+
+          <p class="mt-3 text-gray-600">
+            Manejo de herramientas de oficina para documentación, análisis de
+            datos y presentaciones profesionales.
+          </p>
+
+          <div class="mt-4 flex flex-wrap gap-2">
+            <span class="text-xs bg-gray-200 px-2 py-1 rounded">Word</span>
+            <span class="text-xs bg-gray-200 px-2 py-1 rounded">Excel</span>
+            <span class="text-xs bg-gray-200 px-2 py-1 rounded"
+              >PowerPoint</span
+            >
+          </div>
+
+          <div class="mt-4">
+            <div class="h-2 bg-gray-200 rounded">
+              <div class="h-2 bg-orange-400 rounded w-[70%]"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMPETENCIAS -->
+    <section
+      id="competencias"
+      class="px-10 mt-32 pt-16 pb-28 bg-gray-50 hidden-section"
+    >
+      <!-- HEADER -->
+      <h2 class="secondary-title">COMPETENCIAS</h2>
+      <div class="w-12 h-1 bg-orange-500 mt-4 mb-8 rounded"></div>
+
+      <p
+        class="text-gray-700 text-xl leading-relaxed tracking-wide font-medium"
+      >
+        Habilidades personales que fortalecen mi desempeño profesional y me
+        permiten adaptarme a distintos entornos de trabajo.
+      </p>
+
+      <!-- GRID -->
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mt-12">
+        <!-- CARD -->
+        <div
+          class="group p-6 bg-white rounded-xl border hover:shadow-lg hover:-translate-y-1 transition"
+        >
+          <h3 class="font-semibold text-lg">Trabajo en equipo</h3>
+          <p class="text-sm text-gray-500 mt-2">
+            Colaboración efectiva en entornos de desarrollo.
+          </p>
+        </div>
+
+        <div
+          class="group p-6 bg-white rounded-xl border hover:shadow-lg hover:-translate-y-1 transition"
+        >
+          <h3 class="font-semibold text-lg">Resolución de problemas</h3>
+          <p class="text-sm text-gray-500 mt-2">
+            Análisis y solución de retos técnicos.
+          </p>
+        </div>
+
+        <div
+          class="group p-6 bg-white rounded-xl border hover:shadow-lg hover:-translate-y-1 transition"
+        >
+          <h3 class="font-semibold text-lg">Comunicación</h3>
+          <p class="text-sm text-gray-500 mt-2">
+            Transmisión clara de ideas y soluciones.
+          </p>
+        </div>
+
+        <div
+          class="group p-6 bg-white rounded-xl border hover:shadow-lg hover:-translate-y-1 transition"
+        >
+          <h3 class="font-semibold text-lg">Adaptabilidad</h3>
+          <p class="text-sm text-gray-500 mt-2">
+            Capacidad de ajustarse a nuevos entornos.
+          </p>
+        </div>
+
+        <div
+          class="group p-6 bg-white rounded-xl border hover:shadow-lg hover:-translate-y-1 transition"
+        >
+          <h3 class="font-semibold text-lg">Aprendizaje rápido</h3>
+          <p class="text-sm text-gray-500 mt-2">
+            Adquisición constante de nuevas habilidades.
+          </p>
+        </div>
+
+        <div
+          class="group p-6 bg-white rounded-xl border hover:shadow-lg hover:-translate-y-1 transition"
+        >
+          <h3 class="font-semibold text-lg">Organización</h3>
+          <p class="text-sm text-gray-500 mt-2">
+            Gestión eficiente de tareas y tiempos.
+          </p>
+        </div>
+
+        <div
+          class="group p-6 bg-white rounded-xl border hover:shadow-lg hover:-translate-y-1 transition"
+        >
+          <h3 class="font-semibold text-lg">Atención al detalle</h3>
+          <p class="text-sm text-gray-500 mt-2">
+            Precisión en cada aspecto del desarrollo.
+          </p>
+        </div>
+
+        <div
+          class="group p-6 bg-white rounded-xl border hover:shadow-lg hover:-translate-y-1 transition"
+        >
+          <h3 class="font-semibold text-lg">Creatividad</h3>
+          <p class="text-sm text-gray-500 mt-2">
+            Propuestas innovadoras en soluciones digitales.
+          </p>
+        </div>
+
+        <div
+          class="group p-6 bg-white rounded-xl border hover:shadow-lg hover:-translate-y-1 transition"
+        >
+          <h3 class="font-semibold text-lg">Responsabilidad</h3>
+          <p class="text-sm text-gray-500 mt-2">
+            Compromiso con cada proyecto.
+          </p>
+        </div>
+
+        <div
+          class="group p-6 bg-white rounded-xl border hover:shadow-lg hover:-translate-y-1 transition"
+        >
+          <h3 class="font-semibold text-lg">Adaptabilidad tecnológica</h3>
+          <p class="text-sm text-gray-500 mt-2">
+            Facilidad para aprender nuevas herramientas.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="text-center p-8 mt-20 bg-gray-100">
+      <p class="text-gray-600">
+        © 2026 Ricardo Aguilar — Desarrollador Frontend
+      </p>
+
+      <div class="mt-6 flex justify-center gap-8 text-2xl">
+        <!-- GITHUB -->
+        <a
+          href="https://github.com/Reacxd579"
+          target="_blank"
+          class="hover:text-orange-500 transition duration-300"
+        >
+          <i class="fab fa-github"></i>
+        </a>
+
+        <!-- LINKEDIN -->
+        <a
+          href="https://www.linkedin.com/in/ricardo-aguilar-b7895a384?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+          target="_blank"
+          class="hover:text-orange-500 transition duration-300"
+        >
+          <i class="fab fa-linkedin"></i>
+        </a>
+
+        <!-- GMAIL -->
+        <a
+          href="mailto:reacxd579@gmail.com"
+          class="hover:text-orange-500 transition duration-300"
+        >
+          <i class="fas fa-envelope"></i>
+        </a>
+      </div>
+    </footer>
+    <!-- JS -->
+
+    <script type="module" src="./assets/js/app.js"></script>
+  </body>
+  <!-- BOTONES NAVEGACIÓN -->
+  <div class="fixed bottom-6 right-6 flex flex-col gap-3 z-50">
+    <!-- SUBIR -->
+    <button
+      id="btnUp"
+      class="bg-black text-white p-3 rounded-full shadow-lg hover:bg-orange-500 transition"
+    >
+      <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- BAJAR -->
+    <button
+      id="btnDown"
+      class="bg-black text-white p-3 rounded-full shadow-lg hover:bg-orange-500 transition"
+    >
+      <i class="fas fa-arrow-down"></i>
+    </button>
+  </div>
+</html>
